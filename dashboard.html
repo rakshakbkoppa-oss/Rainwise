@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Monitor rainwater collection, tank capacity, and water usage with the RainWise dashboard.">
+	<meta name="theme-color" content="#166534">
+	<title>RainWise | Smart Dashboard</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+	<header class="dashboard-header">
+		<div>
+			<h1>💧 RainWise</h1>
+			<p>Smart Rainwater Management</p>
+		</div>
+		<nav class="dashboard-nav" aria-label="Main navigation">
+			<a href="index.html">Home</a>
+			<a href="dashboard.html" aria-current="page">Dashboard</a>
+		</nav>
+	</header>
+
+	<main class="dashboard-container">
+		<section class="welcome">
+			<h2>Water Sustainability Dashboard</h2>
+			<p>Monitor your rainwater. Manage your future.</p>
+		</section>
+
+		<section class="stats-grid" aria-label="Water statistics">
+			<div class="stat-card">
+				<div class="stat-icon" aria-hidden="true">🌧️</div>
+				<p>Total Water Collected</p>
+				<h2 id="totalCollected">4,000 L</h2>
+			</div>
+			<div class="stat-card">
+				<div class="stat-icon" aria-hidden="true">🛢️</div>
+				<p>Tank Capacity</p>
+				<h2 id="tankCapacity">5,000 L</h2>
+			</div>
+			<div class="stat-card">
+				<div class="stat-icon" aria-hidden="true">💧</div>
+				<p>Available Water</p>
+				<h2 id="availableWater">4,000 L</h2>
+			</div>
+			<div class="stat-card">
+				<div class="stat-icon" aria-hidden="true">🚿</div>
+				<p>Water Used</p>
+				<h2 id="waterUsed">0 L</h2>
+			</div>
+		</section>
+
+		<section class="dashboard-panel" aria-labelledby="tank-heading">
+			<h2 id="tank-heading">Smart Tank Monitoring</h2>
+			<div class="tank-container">
+				<div class="tank" role="img" aria-label="Tank is 80 percent full">
+					<div class="tank-water" id="tankWater"></div>
+					<div class="tank-label" id="tankLabel">80%</div>
+				</div>
+				<div class="tank-info">
+					<h3 id="tankStatus">Tank Status: Good</h3>
+					<p id="tankDescription">Your tank has sufficient water.</p>
+					<div class="progress-container" role="progressbar" aria-label="Tank capacity" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">
+						<div class="progress-bar" id="progressBar"></div>
+					</div>
+					<p id="remainingSpace">1,000 litres space remaining</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="dashboard-panel" aria-labelledby="usage-heading">
+			<h2 id="usage-heading">Water Usage Management</h2>
+			<p>Enter the amount of water you used.</p>
+			<label for="usageInput">Water usage in litres</label>
+			<input type="number" id="usageInput" placeholder="Enter water usage in litres" min="1" step="1" inputmode="numeric">
+			<button type="button" onclick="addWaterUsage()">Record Water Usage</button>
+			<button class="reset-button" type="button" onclick="resetDashboard()">Reset Dashboard</button>
+			<p id="usageMessage" aria-live="polite"></p>
+		</section>
+
+		<section class="dashboard-panel recommendation" aria-labelledby="recommendation-heading">
+			<h2 id="recommendation-heading">🌱 Smart Water Recommendation</h2>
+			<p id="recommendation">Use harvested rainwater for gardening, cleaning and other suitable activities to reduce freshwater consumption.</p>
+		</section>
+	</main>
+
+	<footer class="dashboard-footer">
+		<p>RainWise | Every Drop Counts 💧</p>
+	</footer>
+	<script src="dashboard.js"></script>
+</body>
+</html>

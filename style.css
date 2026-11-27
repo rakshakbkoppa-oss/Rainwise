@@ -1,0 +1,201 @@
+/* ===== RAINWISE DASHBOARD ===== */
+.dashboard-body {
+	margin: 0;
+	background: #eef6f4;
+	color: #183b40;
+	font-family: Arial, sans-serif;
+}
+
+.dashboard-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 15px;
+	padding: 22px 6%;
+	background: #103d48;
+	color: #fff;
+}
+
+.dashboard-header h1 { margin: 0 0 5px; }
+.dashboard-header p { margin: 0; color: #b8d9d8; }
+.dashboard-nav a {
+	margin-left: 20px;
+	color: #fff;
+	font-weight: bold;
+	text-decoration: none;
+}
+.dashboard-nav a:hover { text-decoration: underline; }
+
+.dashboard-container {
+	width: 90%;
+	max-width: 1200px;
+	margin: 30px auto;
+}
+.welcome { margin-bottom: 25px; }
+.welcome h2 { color: #103d48; font-size: 28px; }
+.welcome p { color: #587579; }
+
+.stats-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 18px;
+}
+.stat-card {
+	padding: 22px;
+	border-radius: 15px;
+	background: #fff;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+.stat-icon { margin-bottom: 12px; font-size: 30px; }
+.stat-card p { margin-bottom: 10px; color: #648083; }
+.stat-card h2 { color: #087e8b; font-size: 25px; }
+
+.dashboard-panel {
+	margin-top: 25px;
+	padding: 25px;
+	border-radius: 15px;
+	background: #fff;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.dashboard-panel h2 { margin-top: 0; margin-bottom: 20px; color: #103d48; }
+
+.tank-container {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 40px;
+}
+.tank {
+	position: relative;
+	width: 180px;
+	height: 250px;
+	overflow: hidden;
+	border: 5px solid #438d9a;
+	border-radius: 18px;
+	background: #e7f5f7;
+}
+.tank-water {
+	position: absolute;
+	bottom: 0;
+	width: 100%;
+	height: 80%;
+	background: linear-gradient(to top, #087e8b, #36b9d0);
+	transition: height 0.8s ease;
+}
+.tank-label {
+	position: absolute;
+	z-index: 2;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	padding: 8px;
+	border-radius: 8px;
+	background: rgba(255, 255, 255, 0.8);
+	color: #103d48;
+	font-size: 25px;
+	font-weight: bold;
+}
+.tank-info { flex: 1; min-width: 230px; }
+.tank-info h3 { margin-bottom: 12px; }
+.progress-container {
+	width: 100%;
+	height: 15px;
+	overflow: hidden;
+	margin: 18px 0;
+	border-radius: 20px;
+	background: #dce9e8;
+}
+.progress-bar {
+	width: 80%;
+	height: 100%;
+	background: #14a38b;
+	transition: width 0.8s;
+}
+
+.dashboard-panel input {
+	box-sizing: border-box;
+	width: 100%;
+	margin: 15px 0;
+	padding: 12px;
+	border: 1px solid #ccd9d7;
+	border-radius: 8px;
+	font: inherit;
+}
+.dashboard-panel button {
+	margin: 5px;
+	padding: 12px 18px;
+	border: 0;
+	border-radius: 8px;
+	background: #087e8b;
+	color: #fff;
+	font: inherit;
+	cursor: pointer;
+}
+.dashboard-panel button:hover { background: #07545c; }
+.dashboard-panel .reset-button { background: #657c80; }
+.dashboard-panel .reset-button:hover { background: #4c6266; }
+#usageMessage { margin-top: 15px; font-weight: bold; }
+
+.recommendation {
+	border-left: 6px solid #26a269;
+	background: #e1f5e9;
+}
+.recommendation p { line-height: 1.8; }
+.dashboard-footer {
+	margin-top: 40px;
+	padding: 20px;
+	background: #103d48;
+	color: #fff;
+	text-align: center;
+}
+
+@media (max-width: 800px) {
+	.stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 500px) {
+	.stats-grid { grid-template-columns: 1fr; }
+	.dashboard-header { flex-direction: column; align-items: flex-start; }
+	.dashboard-nav a { margin-right: 15px; margin-left: 0; }
+	.dashboard-container { width: calc(100% - 32px); }
+	.dashboard-panel { padding: 20px; }
+}
+.quiz-section {
+    background: #e8f5f2;
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 15px;
+    max-width: 900px;
+}
+
+.quiz-question {
+    background: white;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+.quiz-question label {
+    display: block;
+    margin: 12px 0;
+    cursor: pointer;
+}
+
+.quiz-question input {
+    width: auto;
+    margin-right: 8px;
+}
+
+.quiz-section button {
+    background: #087e8b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#quizResult {
+    margin-top: 20px;
+    color: #087e8b;
+}
